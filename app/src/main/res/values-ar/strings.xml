@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Smart Edge Gestures</string>
+    <string name="tile_label">مسجل الشاشة</string>
+    <string name="accessibility_description">يرسم القبضتين على حافتي الشاشة وينفّذ الرجوع والرئيسية والتطبيقات الأخيرة والإشعارات والإعدادات السريعة والقفل ولقطة الشاشة عند السحب. لا يقرأ أي محتوى ولا يرسل أي بيانات خارج الجهاز.</string>
+    <string name="setup_title">إعداد تسجيل الشاشة</string>
+    <string name="audio_media">تسجيل أصوات الوسائط</string>
+    <string name="audio_media_mic">تسجيل صوت الوسائط والميكروفون</string>
+    <string name="audio_mic">تسجيل صوت الميكروفون فقط</string>
+    <string name="audio_none">عدم تسجيل أي صوت</string>
+    <string name="audio_note">تسجيل صوت الوسائط يتطلب Android 10 أو أحدث، وبعض التطبيقات تمنع تسجيل صوتها.</string>
+    <string name="countdown_enable">تشغيل العد التنازلي قبل التسجيل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="record">تسجيل</string>
+    <string name="notif_recording">الشاشة قيد التسجيل</string>
+    <string name="notif_stop">إيقاف</string>
+    <string name="notif_pause">إيقاف مؤقت</string>
+    <string name="notif_resume">استئناف</string>
+</resources>

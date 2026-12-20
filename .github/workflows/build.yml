@@ -1,0 +1,26 @@
+name: Build debug APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Assemble debug APK
+        run: |
+          set -o pipefail
+          gradle assembleDebug --console=plain --stacktrace 2>&1 | tee "$RUNNER_TEMP/klencod-gradle.log"
+      - name: Print compiler diagnostics on failure
+        if: failure()
+        run: grep -E '^e: |^.* e: |error:|FAILED|What went wrong' "$RUNNER_TEMP/klencod-gradle.log" | sed -E 's#file:///[^ ]*/gestures/##' | head -n 150 || true
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: SmartEdge-debug-apk
+          path: app/build/outputs/apk/debug/*.apk

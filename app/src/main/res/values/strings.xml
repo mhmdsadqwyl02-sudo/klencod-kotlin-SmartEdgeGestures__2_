@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Smart Edge Gestures</string>
+    <string name="tile_label">Screen Recorder</string>
+    <string name="accessibility_description">Draws the edge handles and performs Back, Home, Recents, Notifications, Quick Settings, Lock screen and Screenshot when you swipe a handle. No content is read and nothing leaves the device.</string>
+    <string name="setup_title">Screen recording setup</string>
+    <string name="audio_media">Record media sounds</string>
+    <string name="audio_media_mic">Record media sounds and microphone</string>
+    <string name="audio_mic">Record microphone only</string>
+    <string name="audio_none">No audio</string>
+    <string name="audio_note">Media audio needs Android 10+. Some apps block capture of their audio.</string>
+    <string name="countdown_enable">Countdown before recording</string>
+    <string name="cancel">Cancel</string>
+    <string name="record">Record</string>
+    <string name="notif_recording">Screen is being recorded</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_pause">Pause</string>
+    <string name="notif_resume">Resume</string>
+</resources>
